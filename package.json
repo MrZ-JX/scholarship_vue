@@ -1,0 +1,41 @@
+{
+  "name": "scholarship_vue",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "@types/file-saver": "^2.0.7",
+    "@wangeditor/editor": "^5.1.23",
+    "@wangeditor/editor-for-vue": "^5.1.12",
+    "angular-expressions": "^1.1.9",
+    "axios": "^1.5.1",
+    "docx-preview": "^0.3.0",
+    "docxtemplater": "^3.42.7",
+    "docxtemplater-image-module-free": "^1.1.1",
+    "element-plus": "^2.4.1",
+    "element-ui": "^2.15.1",
+    "file-saver": "^2.0.5",
+    "js-cookie": "^3.0.5",
+    "pizzip": "^3.1.4",
+    "vue": "^3.2.13",
+    "vue-property-decorator": "^9.1.2",
+    "vue-router": "^4.0.3",
+    "vue3-cookies": "^1.0.6",
+    "vue3-select": "^0.1.2",
+    "vuex": "^3.4.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-router": "~5.0.0",
+    "@vue/cli-plugin-typescript": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "node-sass": "^4.12.0",
+    "sass": "^1.51.0",
+    "sass-loader": "^8.0.2",
+    "typescript": "~4.5.5",
+    "vue-eslint-parser": "^9.3.2"
+  }
+}
