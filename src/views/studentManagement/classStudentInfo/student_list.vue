@@ -4,7 +4,7 @@
   </el-tooltip>
 
   <div style="float: right" class="mr-3">
-    <el-select placeholder="请选择年级" v-model="selectedOption" class="form-control"
+    <el-select placeholder="默认查询-点击可选择其他班级" v-model="selectedOption" class="form-control"
                @change="handleSelectionChange($event)">
 
       <el-option v-for="option in options" :value="option.acspclcode" :key="option.gradeClass">
@@ -379,5 +379,8 @@ export default {
 .el-popper.is-customized .el-popper__arrow::before {
   background: linear-gradient(45deg, #b2e68d, #bce689);
   right: 0;
+}
+.mr-3{
+  width: 20%; 
 }
 </style>
