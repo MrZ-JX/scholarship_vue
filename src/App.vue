@@ -1,5 +1,6 @@
 <template>
   <div id="app">
+   <AiRobot />
     <router-view></router-view>
   </div>
 

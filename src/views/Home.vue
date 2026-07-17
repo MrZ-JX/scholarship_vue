@@ -2,26 +2,30 @@
   <div class="home">
     <el-container>
       <el-header class="header">
-        <headComponent/>
+        <headComponent />
       </el-header>
       <div class="bullet-wrap">
         <div class="bullet-item">{{ Notice }}</div>
       </div>
       <el-container>
         <el-aside width="220px">
-          <leftNav/>
+          <leftNav />
         </el-aside>
         <el-container>
           <el-main class="elMain">
-            <Tabs/>
-            <br/>
+            <Tabs />
+            <br />
+              <AiRobot />
             <keep-alive>
-              <router-view/>
+              <router-view />
+              
+             
             </keep-alive>
-            <br/>
-            <br/>
+            <br />
+            <br />
             <el-divider>
-              <p>COPYRIGHT © 202310-202407 GUES XXGCXY 20JK2 ZXS</p>
+             
+              <p><a @click="tojsQR()">COPYRIGHT © 202310-202407 GUES XXGCXY 20JK2 ZXS </a></p>
             </el-divider>
           </el-main>
 
@@ -35,17 +39,19 @@
 </template>
 
 <script lang="ts">
+
+import AiRobot from '@/components/AiRobot.vue';
 import headComponent from '@/components/headComponent.vue'
 import leftNav from '@/components/leftNav.vue'
 import Tabs from "@/components/tabs.vue";
-import {reactive, ref, onMounted, toRefs, getCurrentInstance} from 'vue'
-import {useRouter} from "vue-router";
+import { reactive, ref, onMounted, toRefs, getCurrentInstance } from 'vue'
+import { useRouter } from "vue-router";
 
 export default {
   name: 'Home',
   components: {
     Tabs,
-
+    AiRobot,
     leftNav,
     headComponent,
   },
@@ -56,7 +62,7 @@ export default {
   },
   setup() {
     // @ts-ignore
-    const {proxy} = getCurrentInstance()
+    const { proxy } = getCurrentInstance()
     const router = useRouter()
     const Notice = ref('')
 
@@ -74,12 +80,16 @@ export default {
         }
       })
     }
+    const tojsQR = () => { 
+  router.push('/qrcode')
+    }
     onMounted(() => {
       getNotice()
     })
     return {
       Notice,
       getNotice,
+      tojsQR
     }
 
   }
@@ -132,10 +142,9 @@ export default {
   0% {
     transform: translate(100vw);
   }
+
   100% {
     transform: translate(-100%);
   }
 }
-
-
 </style>

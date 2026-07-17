@@ -4,6 +4,21 @@ import { createRouter, createWebHistory, RouteRecordRaw } from 'vue-router';
 
 // 定义路由规则
 const routes = [
+    //扫码模块
+            {
+              path: "/qrcode",
+                name: "qrcode",
+                 meta: { title: "二维码" },
+                 component: () => import("@/components/jsqr.vue")
+            },
+       //智能机器人模块
+            {
+                path: "/robot",
+                name: "robot",
+                 meta: { title: "robot" },
+                component: () => import("@/components/AiRobot.vue"),
+             
+            },
     // 错误页面路由
     {
         path: "/404",
@@ -475,7 +490,8 @@ const routes = [
                         component: () => import("@/views/curriculumManagement/classCurriculumUploaded.vue")
                     }
                 ]
-            }
+            },
+         
         ]
     }
 ];

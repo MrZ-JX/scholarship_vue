@@ -19,6 +19,7 @@
     "element-ui": "^2.15.1",
     "file-saver": "^2.0.5",
     "js-cookie": "^3.0.5",
+    "jsqr": "^1.4.0",
     "pizzip": "^3.1.4",
     "vue": "^3.2.13",
     "vue-property-decorator": "^9.1.2",
@@ -32,8 +33,7 @@
     "@vue/cli-plugin-router": "~5.0.0",
     "@vue/cli-plugin-typescript": "~5.0.0",
     "@vue/cli-service": "~5.0.0",
-    "node-sass": "^4.12.0",
-    "sass": "^1.51.0",
+    "sass": "^1.101.0",
     "sass-loader": "^8.0.2",
     "typescript": "~4.5.5",
     "vue-eslint-parser": "^9.3.2"
